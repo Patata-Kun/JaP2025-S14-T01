@@ -1,0 +1,18 @@
+main {
+    min-height: calc(100vh - 160px);
+  }
+
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  height: 28rem;
+}
+
+.card-img-top {
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+}
